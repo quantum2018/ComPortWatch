@@ -1,0 +1,11 @@
+object MainForm: TMainForm
+  Left = 300
+  Top = 160
+  ClientHeight = 540
+  ClientWidth = 704
+  Color = 2170138
+  OnCreate = MainFormCreate
+  OnDestroy = FormDestroy
+  Position = poDesigned
+  LCLVersion = '5.0.0.4'
+end

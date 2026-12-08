@@ -1,0 +1,169 @@
+object MainForm: TMainForm
+  Left = 300
+  Height = 1290
+  Top = 160
+  Width = 1200
+  Caption = '串口监视 — 端口 (COM 和 LPT)'
+  ClientHeight = 1290
+  ClientWidth = 1200
+  Color = 2170138
+  DesignTimePPI = 192
+  Font.Color = 15460324
+  Font.Height = -28
+  Font.Name = 'Microsoft YaHei UI'
+  LCLVersion = '5.0.1.0'
+  OnCloseQuery = FormCloseQuery
+  OnCreate = FormCreate
+  OnDestroy = FormDestroy
+  object TitleLabel: TLabel
+    Left = 32
+    Height = 40
+    Top = 30
+    Width = 272
+    Caption = '端口 (COM 和 LPT)'
+    Font.Color = 15460324
+    Font.Height = -30
+    Font.Name = 'Microsoft YaHei UI'
+    Font.Style = [fsBold]
+    ParentFont = False
+  end
+  object SettingsLabel: TLabel
+    Left = 1110
+    Height = 40
+    Top = 30
+    Width = 100
+    Caption = '设置'
+    Cursor = crHandPoint
+    Font.Color = 15460324
+    Font.Height = -24
+    Font.Name = 'Microsoft YaHei UI'
+    ParentFont = False
+    OnClick = SettingsLabelClick
+  end
+  object SubLabel: TLabel
+    Left = 32
+    Height = 31
+    Top = 82
+    Width = 600
+    Caption = '列出当前存在的串口，由系统的设备变更消息驱动更新。'
+    Font.Color = 15460324
+    Font.Height = -24
+    Font.Name = 'Microsoft YaHei UI'
+    ParentFont = False
+  end
+  object Btn: TPanel
+    Left = 32
+    Height = 54
+    Top = 130
+    Width = 148
+    BevelOuter = bvNone
+    Caption = '立即刷新'
+    Color = 4340275
+    Font.Color = 15460324
+    Font.Height = -28
+    Font.Name = 'Microsoft YaHei UI'
+    ParentBackground = False
+    ParentColor = False
+    ParentFont = False
+    TabOrder = 0
+    OnClick = BtnClick
+  end
+  object TreeBox: TPaintBox
+    Left = 32
+    Height = 576
+    Top = 198
+    Width = 1128
+    Font.Color = 15460324
+    Font.Height = -28
+    Font.Name = 'Microsoft YaHei UI'
+    ParentFont = False
+    OnMouseDown = TreeBoxMouseDown
+    OnMouseWheel = TreeBoxMouseWheel
+    OnPaint = TreeBoxPaint
+  end
+  object StatusLabel: TLabel
+    Left = 32
+    Height = 37
+    Top = 1160
+    Width = 195
+    Caption = '正在读取串口…'
+    Font.Color = 15460324
+    Font.Height = -28
+    Font.Name = 'Microsoft YaHei UI'
+    Font.Style = [fsBold]
+    ParentFont = False
+  end
+  object LiveLabel: TLabel
+    Left = 32
+    Height = 1
+    Top = 1200
+    Width = 1
+    Font.Color = 15460324
+    Font.Height = -24
+    Font.Name = 'Microsoft YaHei UI'
+    ParentFont = False
+  end
+  object HistoryHost: TPanel
+    Left = 32
+    Height = 296
+    Top = 856
+    Width = 1128
+    BevelOuter = bvNone
+    Color = 3024675
+    Font.Color = 15460324
+    Font.Height = -24
+    Font.Name = 'Microsoft YaHei UI'
+    ParentBackground = False
+    ParentColor = False
+    ParentFont = False
+    TabOrder = 1
+  end
+  object HistoryLabel: TLabel
+    Left = 32
+    Height = 36
+    Top = 806
+    Width = 196
+    Caption = '端口变化历史：'
+    Font.Color = 15460324
+    Font.Height = -28
+    Font.Name = 'Microsoft YaHei UI'
+    ParentFont = False
+  end
+  object ClearHistoryPanel: TPanel
+    Left = 949
+    Height = 51
+    Top = 800
+    Width = 219
+    BevelOuter = bvNone
+    Caption = '清除历史记录'
+    Color = 4340275
+    Font.Color = 15460324
+    Font.Height = -28
+    Font.Name = 'Microsoft YaHei UI'
+    ParentBackground = False
+    ParentColor = False
+    ParentFont = False
+    TabOrder = 2
+    OnClick = ClearHistoryPanelClick
+  end
+  object TrayIcon: TTrayIcon
+    PopUpMenu = TrayMenu
+    OnClick = TrayClick
+    OnDblClick = TrayClick
+  end
+  object TrayMenu: TPopupMenu
+    object OpenItem: TMenuItem
+      Caption = '打开(&O)'
+      Default = True
+      OnClick = OpenItemClick
+    end
+    object SettingsItem: TMenuItem
+      Caption = '设置(&S)'
+      OnClick = SettingsItemClick
+    end
+    object ExitItem: TMenuItem
+      Caption = '退出(&X)'
+      OnClick = ExitItemClick
+    end
+  end
+end

@@ -1,0 +1,26 @@
+# 编译产物
+/ComPortWatch.exe
+/lib/
+*.o
+*.ppu
+*.compiled
+*.obj
+*.a
+
+# Lazarus 会话文件与本地备份
+*.lps
+/backup/
+
+# 运行时日志与调试残留
+ComPortWatch-history.log
+*.log
+cwdebug.txt
+_probe_write2.txt
+.atomic-*.tmp
+
+# Reasonix / 本地工具目录
+.reasonix/
+
+# 系统文件
+Thumbs.db
+desktop.ini
