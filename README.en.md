@@ -129,10 +129,6 @@ features stay the same, but the Fresnel and `sk4d.dll` dependencies are gone, an
 a single exe is enough. On top of that it adds ownership detection, history and
 logging, tray/hotkey support, bilingual UI, and dark/light themes.
 
-<p align="center">
-  <img src="docs/side-by-side.png" width="720" alt="Original Fresnel version (left) and the LCL version (right)">
-</p>
-
 ---
 
 ## Use cases
