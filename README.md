@@ -1,5 +1,9 @@
 # ComPortWatch
 
+<p align="center">
+  <b>简体中文</b> | <a href="README.en.md">English</a>
+</p>
+
 > 一个轻量、事件驱动的 Windows 串口监视器：实时显示串口增删、当前占用进程和历史记录；托盘常驻，支持全局热键、中英文切换、深浅色主题和设置窗口。尤其适合 ESP32、STM32、Arduino 等多串口嵌入式调试。
 >
 > **English** — A lightweight, event-driven serial port monitor for Windows with tray support, a configurable global hotkey, bilingual UI, dark/light themes, and a settings dialog. Especially useful for multi-port embedded debugging (ESP32, STM32, Arduino).
@@ -466,6 +470,7 @@ DLL 或配置文件。
 | `HistoryView.pas` | RichEdit 历史框与逐行着色 |
 | `ComPortWatch.lpi` | Lazarus 工程文件 |
 | `LICENSE` | MIT 许可证 |
+| `README.en.md` | English README（与本文互相切换） |
 | `app-icon.ico` / `appicon.rc` | 程序图标与资源脚本 |
 | `docs/` | 截图、图标源文件和开发文档 |
 | `交接文档.md` | 详细的开发/交接记录（实现细节、验证数据、踩坑） |
