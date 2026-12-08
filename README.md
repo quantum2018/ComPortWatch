@@ -39,6 +39,8 @@ ComPortWatch 是旧 Fresnel 版串口监视器的 LCL 重写版：不依赖 `sk4
 - [版本历史](#版本历史)
 - [已知限制](#已知限制)
 - [常见问题](#常见问题)
+- [官方版本与维护政策](#官方版本与维护政策)
+- [贡献](#贡献)
 - [致谢](#致谢)
 - [License](#license)
 
@@ -576,6 +578,19 @@ DLL 或配置文件。
 窗口关闭只是收进托盘。请右键托盘图标 → `退出`。系统关机/注销时程序也会正常
 退出。
 </details>
+
+---
+
+## 官方版本与维护政策
+
+- **官方仓库**：<https://github.com/quantum2018/ComPortWatch>
+- **官方发布**：<https://github.com/quantum2018/ComPortWatch/releases>
+- 官方 `main` 分支和 Release 只由维护者 `quantum2018` 合并/发布；当前仓库没有
+  其他协作者，其他人没有直接写权限。
+- 本项目采用 **MIT License**：你可以自由下载、复制、fork、修改和分发，但
+  fork 或修改版是独立项目，**不得冒充官方 ComPortWatch**，也不应使用官方
+  名称/图标误导用户。
+- 欢迎 Issue 和 Pull Request；是否合并进官方仓库由维护者决定。
 
 ---
 

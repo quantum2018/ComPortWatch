@@ -39,6 +39,7 @@ Arduino/ESP32 boards.
 - [Version history](#version-history)
 - [Known limitations](#known-limitations)
 - [FAQ](#faq)
+- [Official version and maintenance policy](#official-version-and-maintenance-policy)
 - [Contributing](#contributing)
 - [Acknowledgements](#acknowledgements)
 - [License](#license)
@@ -623,6 +624,22 @@ Delete the `HKCU\Software\ComPortWatch` key, or choose Chinese + Dark in
 Closing the window only hides it to the tray. Use the tray menu → `Exit`. System
 shutdown/logoff also closes it normally.
 </details>
+
+---
+
+## Official version and maintenance policy
+
+- **Official repository**: <https://github.com/quantum2018/ComPortWatch>
+- **Official releases**: <https://github.com/quantum2018/ComPortWatch/releases>
+- Only the maintainer `quantum2018` merges into the official `main` branch and
+  publishes releases. The repository currently has no other collaborators with
+  write access.
+- The project is **MIT-licensed**: you may download, copy, fork, modify, and
+  redistribute it. Forks and modified builds are independent projects and
+  **must not be presented as the official ComPortWatch**, nor use its name/icon
+  in a misleading way.
+- Issues and pull requests are welcome; the maintainer decides whether a change is
+  merged into the official repository.
 
 ---
 
