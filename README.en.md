@@ -7,7 +7,7 @@
 > A lightweight, event-driven serial port monitor for Windows: live port add/remove, the process currently owning each port, and a change history. Tray-resident, with a configurable global hotkey, bilingual UI, dark/light themes, and a settings dialog. Especially useful for multi-port embedded debugging (ESP32, STM32, Arduino).
 
 <p align="center">
-  <img src="docs/ui-main.png" width="560" alt="ComPortWatch main window (Chinese / dark theme)">
+  <img src="docs/ui-main-en.png" width="560" alt="ComPortWatch main window (English / dark theme)">
 </p>
 
 ![Version](https://img.shields.io/badge/version-2.6.2-blue)
@@ -240,29 +240,29 @@ when it changes; the terminal/IDE handles the actual data.
 
 | Main window (Chinese / dark) | Settings |
 | --- | --- |
-| ![Main window](docs/ui-main.png) | ![Settings](docs/settings.png) |
+| ![Main window](docs/ui-main-en.png) | ![Settings](docs/settings-en.png) |
 
 | Port ownership | Port history |
 | --- | --- |
-| ![Port ownership](docs/port-owner-latest.png) | ![Port history](docs/port-history.png) |
+| ![Port ownership](docs/port-owner-en.png) | ![Port history](docs/port-history-en.png) |
 
 <details>
 <summary>More screenshots (history, new-port highlight, tray balloons)</summary>
 
 | Port history | New-port highlight |
 | --- | --- |
-| ![History](docs/port-history.png) | ![Highlight](docs/new-port-highlight.png) |
+| ![History](docs/port-history-en.png) | ![Highlight](docs/new-port-highlight-en.png) |
 
 | Port-added balloon | Port-removed balloon |
 | --- | --- |
-| ![Added balloon](docs/balloon-added.png) | ![Removed balloon](docs/balloon-removed.png) |
+| ![Added balloon](docs/balloon-added-en.png) | ![Removed balloon](docs/balloon-removed-en.png) |
 
 </details>
 
-> The light theme screenshot has a dark title bar because the test machine is
-> Windows 10 with a dark system theme: Windows 10 cannot force a light title bar
-> for an app. The client area is fully light. On Windows 11, ComPortWatch tries
-> `DWMWA_CAPTION_COLOR` / `DWMWA_TEXT_COLOR`, so the title bar becomes light too.
+> In the light theme the client area is fully light. On Windows 10 with a dark
+> system theme the title bar still follows the system and stays dark; Windows 11
+> supports the caption-color attributes used by the code, so the title bar becomes
+> light there too.
 
 ---
 
@@ -353,7 +353,7 @@ Default combination: **`Alt+Win+S`** (`Alt` + `Windows` + `S`).
 ### Settings
 
 <p align="center">
-  <img src="docs/settings.png" width="460" alt="Settings dialog: language, theme, global hotkey">
+  <img src="docs/settings-en.png" width="460" alt="Settings dialog: language, theme, global hotkey">
 </p>
 
 - **Language**: Chinese / English.
