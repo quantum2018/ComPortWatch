@@ -10,12 +10,22 @@
   <img src="docs/ui-main-en.png" width="560" alt="ComPortWatch main window (English / dark theme)">
 </p>
 
-![Version](https://img.shields.io/badge/version-2.6.2-blue)
-![License](https://img.shields.io/badge/License-MIT-yellow.svg)
+[![Version](https://img.shields.io/badge/version-2.6.2-blue)](https://github.com/quantum2018/ComPortWatch/releases/latest)
+[![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 ![Platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011%20x64-lightgrey)
 ![Free Pascal](https://img.shields.io/badge/Free%20Pascal-3.2.2-blue)
 ![Lazarus](https://img.shields.io/badge/Lazarus-5.0RC1-orange)
 ![Dependencies](https://img.shields.io/badge/dependencies-LCL%20only-brightgreen)
+
+<p align="center">
+  <a href="https://github.com/quantum2018/ComPortWatch/releases/latest">
+    <img src="https://img.shields.io/badge/Download_ComPortWatch.exe-v2.6.2-2ea44f?style=for-the-badge&logo=windows" alt="Download ComPortWatch for Windows">
+  </a>
+</p>
+
+<p align="center">
+  <sub>Single Windows x64 executable · no .NET or runtime · never opens the port, so no DTR reset</sub>
+</p>
 
 ComPortWatch is an LCL rewrite of the original Fresnel-based serial port monitor.
 It does not depend on `sk4d.dll`; a single `ComPortWatch.exe` is enough. It **never
@@ -291,11 +301,25 @@ when it changes; the terminal/IDE handles the actual data.
 
 ### Run
 
-1. Get `ComPortWatch.exe` (build it yourself or download a release).
+1. Download `ComPortWatch.exe` (v2.6.2, Windows x64, single file) from
+   [Releases](https://github.com/quantum2018/ComPortWatch/releases/latest), or
+   [build from source](#build-from-source).
 2. Double-click it. The current serial ports are listed immediately.
 3. Click the window close button → the window moves to the tray. Choose `Exit`
    from the tray menu to really stop the process.
 4. While in the tray, press `Alt+Win+S` to bring the window to the front.
+
+**Verify the download (optional)**:
+
+```powershell
+Get-FileHash .\ComPortWatch.exe -Algorithm SHA256
+# expected: EA62707A893FA228F43670E8152C0D04139EB8F15F1BFD42936D13A3C8DB8763
+```
+
+> **Not code-signed**: on first run, Windows SmartScreen may warn "Windows protected
+> your PC". Choose **More info → Run anyway**; the file hash should match the SHA256
+> above. The program makes no network calls and writes nothing outside its own
+> directory, and all source is in this repository.
 
 ### First steps
 

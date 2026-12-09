@@ -1,0 +1,76 @@
+name: Bug 报告
+description: 程序行为不符合预期时使用（崩溃、端口不显示、占用检测不准、托盘异常等）
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈。请尽量把下面的信息填全——串口问题大多和系统版本、驱动、运行方式有关，
+        缺一项往往就要多来回一次。
+
+  - type: input
+    id: os
+    attributes:
+      label: Windows 版本
+      description: 设置 → 系统 → 关于，或运行 winver
+      placeholder: "Windows 11 23H2 22631.4460 / Windows 10 22H2 19045"
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: ComPortWatch 版本
+      description: 窗口标题栏末尾的版本号，例如 v2.6.2
+      placeholder: "v2.6.2"
+    validations:
+      required: true
+
+  - type: input
+    id: device
+    attributes:
+      label: 涉及的串口设备
+      description: 芯片型号与驱动版本（设备管理器 → 端口 → 属性 → 驱动程序）
+      placeholder: "CH340 / CP2102 / FT232 / 蓝牙 SPP / 虚拟串口对 COM11-COM12"
+    validations:
+      required: false
+
+  - type: dropdown
+    id: admin
+    attributes:
+      label: 是否以管理员身份运行
+      options:
+        - 普通权限
+        - 管理员权限
+        - 两种都试过
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      description: 越具体越好，例如「插入设备 → 等待 10 秒 → 列表没有变化」
+      placeholder: |
+        1. 插上 CH340 转串口
+        2. 打开串口助手占用 COM6
+        3. 列表行尾没有出现进程名
+    validations:
+      required: true
+
+  - type: textarea
+    id: behavior
+    attributes:
+      label: 期望行为 / 实际行为
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: 日志或截图
+      description: 图片可直接拖入；历史日志在 exe 同目录的 ComPortWatch-history.log
+      render: text
+    validations:
+      required: false

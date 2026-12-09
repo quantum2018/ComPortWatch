@@ -12,12 +12,22 @@
   <img src="docs/ui-main.png" width="560" alt="ComPortWatch 主界面（中文 / 深色主题）">
 </p>
 
-![Version](https://img.shields.io/badge/version-2.6.2-blue)
-![License](https://img.shields.io/badge/License-MIT-yellow.svg)
+[![Version](https://img.shields.io/badge/version-2.6.2-blue)](https://github.com/quantum2018/ComPortWatch/releases/latest)
+[![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 ![Platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011%20x64-lightgrey)
 ![Free Pascal](https://img.shields.io/badge/Free%20Pascal-3.2.2-blue)
 ![Lazarus](https://img.shields.io/badge/Lazarus-5.0RC1-orange)
 ![Dependencies](https://img.shields.io/badge/dependencies-LCL%20only-brightgreen)
+
+<p align="center">
+  <a href="https://github.com/quantum2018/ComPortWatch/releases/latest">
+    <img src="https://img.shields.io/badge/Download_ComPortWatch.exe-v2.6.2-2ea44f?style=for-the-badge&logo=windows" alt="Download ComPortWatch for Windows">
+  </a>
+</p>
+
+<p align="center">
+  <sub>Windows x64 单文件 · 无需 .NET / 运行库 · 不打开串口，不会让 Arduino 复位</sub>
+</p>
 
 ComPortWatch 是旧 Fresnel 版串口监视器的 LCL 重写版：不依赖 `sk4d.dll`，单个
 `ComPortWatch.exe` 即可运行。它**不打开串口**，只通过 Windows 的设备变更消息和
@@ -294,10 +304,22 @@ ComPortWatch 只负责“端口层”的观察，不传输数据。推荐和下�
 
 ### 直接运行
 
-1. 取得 `ComPortWatch.exe`（自行编译，或从发布渠道获取）。
+1. 从 [Releases](https://github.com/quantum2018/ComPortWatch/releases/latest) 下载
+   `ComPortWatch.exe`（v2.6.2，Windows x64，单文件）；或按[从源码构建](#从源码构建)自行编译。
 2. 双击运行。窗口出现后即可查看当前串口列表。
 3. 点窗口关闭按钮 → 收进托盘；在托盘菜单里选「退出」才会真正结束进程。
 4. 收进托盘后按 `Alt+Win+S` 可以随时把窗口叫回最前。
+
+**校验下载文件（可选）**：
+
+```powershell
+Get-FileHash .\ComPortWatch.exe -Algorithm SHA256
+# 期望：EA62707A893FA228F43670E8152C0D04139EB8F15F1BFD42936D13A3C8DB8763
+```
+
+> **未做代码签名**：首次运行时 Windows SmartScreen 可能提示「已保护你的电脑」。
+> 点「更多信息 → 仍要运行」即可，文件哈希应与上面的 SHA256 一致。程序不联网、
+> 不写系统目录，源码全部在本仓库，可自行编译核对。
 
 ### 首次使用建议
 
