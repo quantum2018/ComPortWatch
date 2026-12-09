@@ -24,3 +24,11 @@ _probe_write2.txt
 # 系统文件
 Thumbs.db
 desktop.ini
+
+# 根目录设计稿/截图残留（正本在 docs/icon-candidates/，不要把副本提交回根目录）
+/vga*.png
+/file.png
+/icon1.png
+/_newicon.png
+/_icon-preview.png
+/portmon.ico
