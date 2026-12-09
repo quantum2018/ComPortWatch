@@ -15,6 +15,7 @@
 ![Version](https://img.shields.io/badge/version-2.6.2-blue)
 ![License](https://img.shields.io/badge/License-MIT-yellow.svg)
 ![Platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011%20x64-lightgrey)
+![Free Pascal](https://img.shields.io/badge/Free%20Pascal-3.2.2-blue)
 ![Lazarus](https://img.shields.io/badge/Lazarus-5.0RC1-orange)
 ![Dependencies](https://img.shields.io/badge/dependencies-LCL%20only-brightgreen)
 
@@ -22,12 +23,16 @@ ComPortWatch 是旧 Fresnel 版串口监视器的 LCL 重写版：不依赖 `sk4
 `ComPortWatch.exe` 即可运行。它**不打开串口**，只通过 Windows 的设备变更消息和
 系统句柄表观察端口，因此不会影响串口通信，也不会让 Arduino 等设备复位。
 
+项目使用 **Free Pascal（Object Pascal）** 编写，在 **Lazarus IDE 5.0RC1 + LCL**
+中开发和构建；工程文件是 `ComPortWatch.lpi`。
+
 ---
 
 ## 目录
 
 - [功能特性](#功能特性)
 - [背景](#背景)
+- [技术栈](#技术栈)
 - [用途与适用场景](#用途与适用场景)
 - [界面预览](#界面预览)
 - [快速开始](#快速开始)
@@ -148,6 +153,19 @@ Lazarus LCL 重写版：界面和核心功能保持一致，但去掉了 Fresnel
 <p align="center">
   <img src="docs/side-by-side.png" width="720" alt="旧 Fresnel 版（左）与 LCL 版（右）对比">
 </p>
+
+---
+
+## 技术栈
+
+| 项目 | 说明 |
+| --- | --- |
+| 编程语言 | **Object Pascal**，使用 **Free Pascal 3.2.2** 编译（x86_64-win64） |
+| 开发环境 | **Lazarus IDE 5.0RC1**；工程文件 `ComPortWatch.lpi` |
+| GUI 框架 | **LCL**（Lazarus Component Library），标准 Windows 控件 + 自绘端口列表 |
+| 系统接口 | Win32、SetupAPI、DWM、uxtheme、RichEdit、Registry |
+| 构建 | `lazbuild ComPortWatch.lpi`，或在 Lazarus IDE 中 Build |
+| 发布形态 | 单个原生 Windows x64 exe，无 .NET/运行库/外部 DLL |
 
 ---
 
@@ -377,6 +395,9 @@ HKEY_CURRENT_USER\Software\ComPortWatch
 ---
 
 ## 从源码构建
+
+项目使用 **Free Pascal** 编写，推荐用 **Lazarus IDE** 打开 `ComPortWatch.lpi`
+开发和调试；命令行构建使用 `lazbuild`。
 
 ### 依赖
 

@@ -13,6 +13,7 @@
 ![Version](https://img.shields.io/badge/version-2.6.2-blue)
 ![License](https://img.shields.io/badge/License-MIT-yellow.svg)
 ![Platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011%20x64-lightgrey)
+![Free Pascal](https://img.shields.io/badge/Free%20Pascal-3.2.2-blue)
 ![Lazarus](https://img.shields.io/badge/Lazarus-5.0RC1-orange)
 ![Dependencies](https://img.shields.io/badge/dependencies-LCL%20only-brightgreen)
 
@@ -22,12 +23,16 @@ opens the serial ports**. It only observes the Windows device-change messages an
 the system handle table, so it does not disturb serial traffic and does not reset
 Arduino/ESP32 boards.
 
+The project is written in **Free Pascal (Object Pascal)** and developed/built with
+the **Lazarus IDE 5.0RC1 + LCL**; the project file is `ComPortWatch.lpi`.
+
 ---
 
 ## Contents
 
 - [Features](#features)
 - [Background](#background)
+- [Tech stack](#tech-stack)
 - [Use cases](#use-cases)
 - [Screenshots](#screenshots)
 - [Quick start](#quick-start)
@@ -129,6 +134,19 @@ widget set. This repository is a Lazarus LCL rewrite: the interface and core
 features stay the same, but the Fresnel and `sk4d.dll` dependencies are gone, and
 a single exe is enough. On top of that it adds ownership detection, history and
 logging, tray/hotkey support, bilingual UI, and dark/light themes.
+
+---
+
+## Tech stack
+
+| Item | Description |
+| --- | --- |
+| Language | **Object Pascal**, compiled with **Free Pascal 3.2.2** (x86_64-win64) |
+| IDE | **Lazarus IDE 5.0RC1**; project file `ComPortWatch.lpi` |
+| GUI | **LCL** (Lazarus Component Library), native Windows controls plus a custom-drawn port list |
+| System APIs | Win32, SetupAPI, DWM, uxtheme, RichEdit, Registry |
+| Build | `lazbuild ComPortWatch.lpi`, or Build in the Lazarus IDE |
+| Distribution | A single native Windows x64 exe; no .NET/runtime/external DLL |
 
 ---
 
@@ -407,6 +425,10 @@ HKEY_CURRENT_USER\Software\ComPortWatch
 ---
 
 ## Build from source
+
+The project is written in **Free Pascal**. The recommended workflow is to open
+`ComPortWatch.lpi` in the **Lazarus IDE** for development and debugging; use
+`lazbuild` for command-line builds.
 
 ### Dependencies
 
