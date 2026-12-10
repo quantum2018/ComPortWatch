@@ -17,7 +17,7 @@ Lazarus 标准 LCL 控件绘制，不再依赖 Fresnel 控件集、不再需要�
   （v2.1.0 加宽，便于长串口名在历史框里单行显示），位置 (300,160)
 - 窗口标题末尾带版本号（当前 **v2.5.0**）；版本常量是 `MainUnit.pas` 里的
   `cAppVersion`，升级只改这一处，标题栏/任务栏/托盘提示会一起变。
-  **每次修改都要递增版本号**（功能/大改 x.y.0，修复 x.y.z），并同步更新本文与交接文档；
+  **每次修改都要递增版本号**（功能/大改 x.y.0，修复 x.y.z），并同步更新本文与 README 的版本引用；
   同时要在 `MainUnit.pas` 顶部「七、版本变更记录」里补一行
   `【时间戳】【版本号】【变更说明】`（单行不换行）
 - 树形列表、`立即刷新` 按钮、状态行与监听状态行，文本与旧版逐字一致
@@ -241,7 +241,7 @@ C:\lazarus\lazbuild.exe --lazarusdir=C:\lazarus ^
 | `ComPortWatch-history.log` | 运行时生成：端口变化日志（与 exe 同目录；不可写时在 `%LOCALAPPDATA%\ComPortWatch\`） |
 | `docs\` | 界面截图与对比图 |
 
-`PortEnum.pas` 是原样复制的，连 `{$IFDEF PORTSIM}` 测试钩子也保留着，用法见旧版交接文档第 7 节。
+`PortEnum.pas` 是原样复制的，连 `{$IFDEF PORTSIM}` 测试钩子也保留着，用法见该文件开头的说明。
 
 ## 4.1 代码导读
 
@@ -330,7 +330,7 @@ C:\lazarus\lazbuild.exe --lazarusdir=C:\lazarus ^
 ## 7. 与旧版的差异
 
 1. **标题栏显示的是真正的标题**（`串口监视 — 端口 (COM 和 LPT)`）。旧版固定显示 `FormTitle`，
-   是 Fresnel 的 bug（见旧交接文档 6.1），这版顺带修好了。
+   是 Fresnel 的 bug，这版顺带修好了。
 2. **文字渲染是 GDI ClearType**，旧版是 Skia 灰度抗锯齿。字号和墨迹包围盒一致，但笔画的
    次像素着色略有不同。
 3. **按钮没有 1 px 描边**：`TPanel` 按调色板填充，旧版那条 `#454D56` 的细边没有画。
@@ -560,7 +560,7 @@ Medium。写权限来自 DACL（`Everyone:(F)`），清除完整性标签不影�
 
 ## 10. 后续可做
 
-同旧版交接文档第 9 节（显示启用/禁用状态、VID/PID、COM 与 LPT 分组、复制到剪贴板）。
+可继续做：显示启用/禁用状态、VID/PID、COM 与 LPT 分组、复制到剪贴板。
 端口占用检测已在 v2.2.3 做了。托盘常驻也已经做了。
 
 如果还要继续做托盘相关的，可以加：端口变化时弹气泡提示（`TrayIcon.BalloonHint`）、

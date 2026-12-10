@@ -518,10 +518,9 @@ DLL 或配置文件。
 | `README.en.md` | English README（与本文互相切换） |
 | `app-icon.ico` / `appicon.rc` | 程序图标与资源脚本 |
 | `docs/` | 截图、图标源文件和开发文档 |
-| `交接文档.md` | 详细的开发/交接记录（实现细节、验证数据、踩坑） |
 | `docs/DEVELOPMENT.md` | 早期 README 的技术细节备份（内部开发参考） |
 
-更深入的实现说明、调试记录和历史变更，见 [`交接文档.md`](交接文档.md)。
+更深入的实现说明、调试记录和历史变更，见 [`docs/DEVELOPMENT.md`](docs/DEVELOPMENT.md)。
 
 ---
 
@@ -572,7 +571,8 @@ DLL 或配置文件。
 先确认程序进程仍在（任务管理器）。如果托盘图标不可见，可能是 Windows 把图标
 收进了隐藏区域；也可以在任务栏设置里把 ComPortWatch 设为始终显示。若 exe 所在
 目录被标记为“低完整性”，可能出现 SmartScreen 拦截或托盘图标异常；把 exe 放到
-普通目录并解除文件“阻止”即可。详见 `交接文档.md` 第 13 节。
+普通目录并解除文件“阻止”即可。详见 `docs/DEVELOPMENT.md` 中「双击弹 SmartScreen /
+没有托盘图标：查目录的完整性标签」一节。
 </details>
 
 <details>
@@ -640,8 +640,8 @@ DLL 或配置文件。
 ## 贡献
 
 - 欢迎提交 Issue 和 Pull Request。
-- 修改代码前建议先读 [`交接文档.md`](交接文档.md)，里面记录了架构、历史踩坑和
-  验证方法。
+- 修改代码前建议先读 [`docs/DEVELOPMENT.md`](docs/DEVELOPMENT.md)，里面记录了架构、
+  历史踩坑和验证方法。
 - 每次修改代码请递增 `MainUnit.pas` 的 `cAppVersion`，并在文件头
   「七、版本变更记录」中补一行
   `【时间戳】【版本号】【变更说明】`（单行不换行）。

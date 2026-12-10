@@ -559,11 +559,10 @@ DLLs, or configuration files are needed next to it.
 | `README.en.md` | This English README |
 | `app-icon.ico` / `appicon.rc` | Application icon and resource script |
 | `docs/` | Screenshots, icon sources, and development notes |
-| `交接文档.md` | Detailed development/handover notes (Chinese) |
 | `docs/DEVELOPMENT.md` | Earlier README technical backup (internal reference) |
 
 For deeper implementation notes, debugging history, and verification data, see
-[`交接文档.md`](交接文档.md) (Chinese).
+[`docs/DEVELOPMENT.md`](docs/DEVELOPMENT.md) (Chinese).
 
 ---
 
@@ -620,7 +619,7 @@ Check that the process is still running in Task Manager. If the tray icon is
 hidden, Windows may have moved it to the overflow area; configure the taskbar to
 always show ComPortWatch. If the exe directory has a low-integrity label, SmartScreen
 or tray behavior may be affected; move the exe to a normal folder and unblock the
-file. See section 13 of `交接文档.md`.
+file. See the "SmartScreen / no tray icon" section of `docs/DEVELOPMENT.md`.
 </details>
 
 <details>
@@ -692,8 +691,8 @@ shutdown/logoff also closes it normally.
 ## Contributing
 
 - Issues and pull requests are welcome.
-- Before changing code, read [`交接文档.md`](交接文档.md) (Chinese) for architecture,
-  past pitfalls, and verification methods.
+- Before changing code, read [`docs/DEVELOPMENT.md`](docs/DEVELOPMENT.md) (Chinese) for
+  architecture, past pitfalls, and verification methods.
 - For every code change, increment `cAppVersion` in `MainUnit.pas` and add one line
   to the "version change record" comment near the top of the file:
   `【date】【version】【change】` (single line, no wrapping).
